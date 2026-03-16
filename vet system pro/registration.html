@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration | VetSystem Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="sidebar">
+        <h2>🐾 VetSystem</h2>
+        <nav>
+            <a href="dashboard.html">🏠 Dashboard</a>
+            <a href="registration.html" class="active">🐕 1. Registration</a>
+            <a href="appointments.html">📅 2. Appointments</a>
+            <a href="clinical.html">🩺 3-6. Medical Suite</a>
+            <a href="billing.html">💰 7. Billing</a>
+            <a href="reports.html">📊 8. Analytics</a>
+        </nav>
+    </div>
+
+    <main class="main-view">
+        <div class="card">
+            <h1>New Patient Registration</h1>
+            <p>Complete the form to create a new record in the Animal Data Store.</p>
+            
+            <form id="regForm">
+                <h3 style="margin: 20px 0 10px; color: var(--accent);">👤 Owner Details</h3>
+                <div class="grid-form">
+                    <input type="text" placeholder="Owner Full Name" required>
+                    <input type="tel" placeholder="Phone Number" required>
+                    <textarea style="grid-column: span 2;" placeholder="Residential Address"></textarea>
+                </div>
+
+                <h3 style="margin: 30px 0 10px; color: var(--accent);">🐾 Pet Details</h3>
+                <div class="grid-form">
+                    <input type="text" placeholder="Animal Name" required>
+                    <input type="text" placeholder="Species (e.g. Dog, Cat)">
+                    <input type="text" placeholder="Breed">
+                    <input type="number" placeholder="Age">
+                    <select>
+                        <option>Gender</option>
+                        <option>Male</option>
+                        <option>Female</option>
+                    </select>
+                    <input type="text" placeholder="Weight (kg)">
+                    <input type="text" placeholder="Microchip Number" style="grid-column: span 2;">
+                </div>
+                <br>
+                <button type="submit" class="btn-primary">Save to Database</button>
+            </form>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

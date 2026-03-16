@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard | VetSystem Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        .stat-card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+        .stat-card h3 { font-size: 0.9rem; color: #7f8c8d; text-transform: uppercase; }
+        .stat-card p { font-size: 1.8rem; font-weight: bold; color: var(--primary); }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <h2>🐾 VetSystem</h2>
+        <nav>
+            <a href="dashboard.html" class="active">🏠 Dashboard</a>
+            <a href="registration.html">🐕 1. Registration</a>
+            <a href="appointments.html">📅 2. Appointments</a>
+            <a href="clinical.html">🩺 3-6. Medical Suite</a>
+            <a href="billing.html">💰 7. Billing</a>
+            <a href="reports.html">📊 8. Analytics</a>
+        </nav>
+    </div>
+
+    <main class="main-view">
+        <div class="module-header" style="margin-bottom: 30px;">
+            <h1>Clinic Overview</h1>
+            <p>Welcome back, Admin. Monitoring real-time data flow.</p>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h3>Total Patients</h3>
+                <p>1,240</p>
+            </div>
+            <div class="stat-card">
+                <h3>Today's Appts</h3>
+                <p>12</p>
+            </div>
+            <div class="stat-card">
+                <h3>In-Clinic</h3>
+                <p>4</p>
+            </div>
+            <div class="stat-card" style="border-bottom: 4px solid var(--success);">
+                <h3>Revenue (Today)</h3>
+                <p>₹840.00</p>
+            </div>
+        </div>
+
+        <div class="grid-form">
+            <div class="card">
+                <h3>Recent Registrations</h3>
+                <ul id="recentPets" style="list-style: none; margin-top: 15px;">
+                    <li style="color: #999;">No pets registered yet.</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Quick Actions</h3>
+                <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 15px;">
+                    <button onclick="location.href='registration.html'" class="btn-primary" style="background: var(--accent);">➕ Register New Pet</button>
+                    <button onclick="location.href='appointments.html'" class="btn-primary" style="background: var(--warning);">📅 Book Appointment</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

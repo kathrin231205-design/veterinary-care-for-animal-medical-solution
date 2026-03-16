@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Medical Suite | VetSystem Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="sidebar">
+        <h2>🐾 VetSystem</h2>
+        <nav>
+            <a href="dashboard.html">🏠 Dashboard</a>
+            <a href="registration.html">🐕 1. Registration</a>
+            <a href="appointments.html">📅 2. Appointments</a>
+            <a href="clinical.html" class="active">🩺 3-6. Medical Suite</a>
+            <a href="billing.html">💰 7. Billing</a>
+            <a href="reports.html">📊 8. Analytics</a>
+        </nav>
+    </div>
+
+    <main class="main-view">
+        <div class="card">
+            <h1>Clinical Examination & Treatment</h1>
+            
+            <h3 style="margin-top: 20px; color: var(--accent);">🩺 Step 1: Physical Exam & Diagnosis</h3>
+            <div class="grid-form">
+                <input type="text" placeholder="Active Patient ID (e.g. ANI-101)" required>
+                <input type="text" placeholder="Vitals (Temp, Pulse, Resp)">
+                <textarea style="grid-column: span 2;" placeholder="Clinical Observations & Findings"></textarea>
+                <input type="text" placeholder="Final Diagnosis" style="grid-column: span 2; border: 2px solid #3498db;">
+            </div>
+
+            <hr style="margin: 30px 0; border: 0; border-top: 1px solid #eee;">
+
+            <h3 style="color: var(--success);">💊 Step 2: Treatment & Vaccinations</h3>
+            <div class="grid-form">
+                <input type="text" placeholder="Medication Name (M4)">
+                <input type="text" placeholder="Dosage (e.g. 5mg BID)">
+                <input type="text" placeholder="Duration (e.g. 7 Days)">
+                <input type="text" placeholder="Vaccine Administered (M5)">
+                <input type="date" title="Next Vaccination Due Date">
+                <input type="number" placeholder="Treatment Cost ($)">
+            </div>
+
+            <hr style="margin: 30px 0; border: 0; border-top: 1px solid #eee;">
+
+            <h3 style="color: #9b59b6;">🔬 Step 3: Laboratory Results</h3>
+            <div class="grid-form">
+                <select>
+                    <option>Select Lab Test</option>
+                    <option>Blood Work</option>
+                    <option>X-Ray / Imaging</option>
+                    <option>Urinalysis</option>
+                </select>
+                <select>
+                    <option>Test Status</option>
+                    <option>Sample Collected</option>
+                    <option>Results Pending</option>
+                    <option>Completed</option>
+                </select>
+                <textarea style="grid-column: span 2;" placeholder="Lab Result Summary / Notes"></textarea>
+            </div>
+          <br>
+            <button class="btn-primary" style="background: var(--primary);">Save Medical Record</button>
+        </div>
+    </main>
+</body>
+</html>

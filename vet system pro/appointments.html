@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Appointments | VetSystem Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="sidebar">
+        <h2>🐾 VetSystem</h2>
+        <nav>
+            <a href="dashboard.html">🏠 Dashboard</a>
+            <a href="registration.html">🐕 1. Registration</a>
+            <a href="appointments.html" class="active">📅 2. Appointments</a>
+            <a href="clinical.html">🩺 3-6. Medical Suite</a>
+            <a href="billing.html">💰 7. Billing</a>
+            <a href="reports.html">📊 8. Analytics</a>
+        </nav>
+    </div>
+
+    <main class="main-view">
+        <div class="card">
+            <h1>Schedule Appointment</h1>
+            <br>
+            <form id="appointmentForm">
+                <div class="grid-form">
+                    <div class="form-group">
+                        <label>Search Animal ID</label>
+                        <input type="text" id="animalId" placeholder="Enter ID (e.g. ANI-101)" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Assigned Veterinarian</label>
+                        <select id="vetSelect">
+                            <option>Dr. Sarah (Surgeon)</option>
+                            <option>Dr. Mike (General)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Date</label>
+                        <input type="date" id="apptDate" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Time Slot</label>
+                        <input type="time" id="apptTime">
+                    </div>
+                    <textarea id="apptReason" style="grid-column: span 2; min-height: 100px;" placeholder="Reason for Visit / Symptoms"></textarea>
+                    
+                    <button type="submit" class="btn-primary" style="background: var(--warning); grid-column: span 2; margin-top: 10px;">
+                        Book Appointment
+                    </button>
+                </div>
+            </form>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

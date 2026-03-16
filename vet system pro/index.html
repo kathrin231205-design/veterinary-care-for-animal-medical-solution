@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login | VetSystem Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body { 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            background: #2c3e50; 
+        }
+        .login-card {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            width: 100%;
+            max-width: 400px;
+        }
+        .login-card h2 { text-align: center; color: var(--primary); margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+
+    <div class="login-card">
+        <h2>🐾 VetSystem Admin</h2>
+        <p style="text-align: center; color: #666; margin-bottom: 30px;">Please enter your credentials</p>
+        
+        <form id="loginForm">
+            <div class="form-group">
+                <label>Username</label>
+                <input type="text" id="username" placeholder="admin" required>
+            </div>
+            <div class="form-group" style="margin-top: 15px;">
+                <label>Password</label>
+                <input type="password" id="password" placeholder="••••••••" required>
+            </div>
+            
+            <button type="submit" class="btn-primary" style="background: var(--accent); margin-top: 30px;">
+                Access Dashboard
+            </button>
+        </form>
+    </div>
+<script>
+    document.getElementById('loginForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        const btn = e.target.querySelector('button');
+        btn.innerText = "Authenticating...";
+        btn.style.opacity = "0.7";
+
+        // This timer simulates the "Checking Database" phase from your DFD
+        setTimeout(() => {
+            // This is the line that determines the destination
+            window.location.href = 'dashboard.html'; 
+        }, 800);
+    });
+</script>
+</body>
+</html>

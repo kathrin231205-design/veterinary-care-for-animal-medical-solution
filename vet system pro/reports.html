@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Analytics | VetSystem Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="sidebar">
+        <h2>🐾 VetSystem</h2>
+        <nav>
+            <a href="dashboard.html">🏠 Dashboard</a>
+            <a href="registration.html">🐕 1. Registration</a>
+            <a href="appointments.html">📅 2. Appointments</a>
+            <a href="clinical.html">🩺 3-6. Medical Suite</a>
+            <a href="billing.html">💰 7. Billing</a>
+            <a href="reports.html" class="active">📊 8. Analytics</a>
+        </nav>
+    </div>
+
+    <main class="main-view">
+        <div class="card">
+            <h1>Module 8: System Analytics</h1>
+            <p>Real-time monitoring of Clinic Performance (Ref: DFD Level-1)</p>
+            
+            <div class="grid-form" style="margin-top: 25px;">
+                <div class="card" style="border-top: 4px solid var(--warning);">
+                    <h3>🔔 Notifications Store</h3>
+                    <ul style="list-style: none; margin-top: 15px; font-size: 0.9rem;">
+                        <li style="padding: 10px 0; border-bottom: 1px solid #eee;">✅ Payment of ₹1,200 confirmed for ANI-102</li>
+                        <li style="padding: 10px 0; border-bottom: 1px solid #eee;">📅 New Appointment: ANI-105 at 4:30 PM</li>
+                        <li style="padding: 10px 0;">🏥 System Health: All modules online</li>
+                    </ul>
+                </div>
+
+                <div class="card" style="border-top: 4px solid var(--accent);">
+                    <h3>⭐ Customer Reviews</h3>
+                    <div style="margin-top: 15px;">
+                        <blockquote style="font-style: italic; border-left: 3px solid var(--accent); padding-left: 10px; margin-bottom: 15px;">
+                            "The new booking system is so much faster! Great work."
+                            <br><small>— Rahul Verma</small>
+                        </blockquote>
+                        <blockquote style="font-style: italic; border-left: 3px solid var(--accent); padding-left: 10px;">
+                            "Very easy to track my pet's medical history."
+                            <br><small>— Sneha Kapoor</small>
+                        </blockquote>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card" style="margin-top: 20px; text-align: center; background: #f9f9f9; border: 2px dashed #ccc;">
+                <p style="color: #666; padding: 40px;">📈 Monthly Revenue Graph (Data linked to Payment Store)</p>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
